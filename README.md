@@ -30,6 +30,8 @@
 
 ### 💼 Experience Highlights
 
+**Currently building** the Agentic AI system at VNPT SI
+
 **Software Engineer Intern** @ Open Energy Dashboard *(Sep – Dec 2025)*  
 
 **Software Engineer Intern** @ FPT Software *(May – Aug 2025)*  
