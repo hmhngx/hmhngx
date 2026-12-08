@@ -3,8 +3,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=harrison-nguyen&color=0e75b6&style=flat&label=Profile+Views) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hmh-nguyen/) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-portfolio-harrison-nguyens-projects.vercel.app/)
 
 ### 📌 About Me
-- 🎓 **Rising Senior** at **Dickinson College** — B.S. in **Computer Science & Mathematics**
-- 💡 Passionate about **full-stack development**, **scalable systems**, **distributed architectures**, and **AI-powered applications**.
+- 🎓 **Senior** at **Dickinson College** — B.S. in **Computer Science**
+- 💡 Passionate about **full-stack development**, **scalable systems**, **distributed architectures**, and **Agentic AI**.
 - 😎 **Hobbies**: Soccer, Basketball, Watching T1 (League of Legends).
 
 ---
